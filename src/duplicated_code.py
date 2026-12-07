@@ -1,14 +1,16 @@
+def summarize_items(items):
+    count = len(items)
+    total = sum(items)
+    return {
+        "count": count,
+        "total": total,
+        "average": total / max(1, count),
+    }
+
+
 def summarize_sales(sales):
-    result = {}
-    result["count"] = len(sales)
-    result["total"] = sum(sales)
-    result["average"] = result["total"] / max(1, result["count"])
-    return result
+    return summarize_items(sales)
 
 
 def summarize_purchases(purchases):
-    result = {}
-    result["count"] = len(purchases)
-    result["total"] = sum(purchases)
-    result["average"] = result["total"] / max(1, result["count"])
-    return result
+    return summarize_items(purchases)
